@@ -119,14 +119,14 @@ class Ui_MainWindow(QMainWindow):
                     ("Hund", "Σκύλος"),
                 ],
                 "Französisch": [
-                    ("Haus", "Maison"),
-                    ("Baum", "Arbre"),
-                    ("Hund", "Chien"),
+                    ("Haus", "maison"),
+                    ("Baum", "arbre"),
+                    ("Hund", "chien"),
                 ],
                 "Englisch": [
-                    ("Haus", "House"),
-                    ("Baum", "Tree"),
-                    ("Hund", "Dog"),
+                    ("Haus", "house"),
+                    ("Baum", "tree"),
+                    ("Hund", "dog"),
                 ],
             }
 
